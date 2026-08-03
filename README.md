@@ -17,9 +17,5 @@
 - JavaScript
 - Git
 
-## 🚀 Projects
-- User Management System
-- TravelEase (Travel Management Web Application)
-
 ## 📫 Connect with Me
 - GitHub: https://github.com/12-tbool
