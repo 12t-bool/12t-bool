@@ -52,5 +52,12 @@ A Java Servlet & JSP application with CRUD operations, authentication, and MySQL
 ## 📫 Connect With Me
 
 - GitHub: https://github.com/12-tbool
+- ## 📊 GitHub Stats
+
+![Tasneem's GitHub Stats](https://github-readme-stats.vercel.app/api?username=12-tbool&show_icons=true&theme=tokyonight)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=12-tbool&layout=compact&theme=tokyonight)
+
+![GitHub Streak](https://streak-stats.demolab.com?user=12-tbool&theme=tokyonight)
 
 ⭐ Thanks for visiting my profile!
