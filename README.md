@@ -313,12 +313,10 @@ https://github-explorer-pro.netlify.app/
 # 💼 Experience
 
 
-## 💻 Software Engineer Intern
+## Tourism Intern
 
 ### Jammu & Kashmir Tourism Development Corporation (JKTDC)
 
-
-- Assisted in software development and digital initiatives.
 - Worked on documentation and workflow improvements.
 - Studied tourism technology operations.
 - Visited and analyzed JKTDC-managed hotels for operational understanding.
