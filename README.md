@@ -57,7 +57,7 @@ https://github.com/12t-bool/ECOMMERCE
 Animated developer portfolio showcasing my skills, projects, education, and experience.
 
 🔗 **Repository:**  
-(Add your repository link here)
+https://github.com/12t-bool/tasneem-portfolio
 
 ---
 
