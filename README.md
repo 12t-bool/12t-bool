@@ -4,7 +4,6 @@
 
 <br><br>
 
-<img src="https://komarev.com/ghpvc/?username=12t-bool&label=PROFILE+VIEWS&color=00F7FF&style=for-the-badge" />
 
 </div>
 
