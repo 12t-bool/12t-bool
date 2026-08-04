@@ -1,224 +1,211 @@
-# Hi 👋, I'm Tasneem Khanum
+<div align="center">
 
-## 💻 Software Engineer
+<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=28&duration=3000&pause=1000&color=00A8FF&center=true&vCenter=true&width=700&lines=Hi+👋+I'm+Tasneem+Khanum;Software+Engineer;Front-End+Developer;Java+Developer;Full+Stack+Developer" />
 
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=24&duration=3000&pause=1000&color=2563EB&center=true&vCenter=true&width=600&lines=Software+Engineer;Front-End+Developer;Java+Developer;Full+Stack+Developer" />
+<br>
+
+<p>
+Software Engineer passionate about building modern, responsive and user-friendly web applications with clean code and elegant designs.
 </p>
 
-Passionate about building modern, responsive, and user-friendly web applications with clean code and elegant design.
+</div>
 
 ---
 
-# 👩‍💻 About Me
+<div align="center">
 
-💻 Software Engineer passionate about developing scalable and user-friendly applications.
+## 👩‍💻 About Me
 
-🎓 Bachelor's in Tourism Studies with a Diploma in Software Engineering.
+</div>
 
-🌱 Currently learning React, .NET, Node.js, and Full-Stack Development.
+<table>
+<tr>
+<td width="50%">
 
-🚀 Interested in Front-End Development, Java Development, and modern web technologies.
+💻 Software Engineer building scalable applications.
 
-💡 I enjoy solving real-world problems through clean and efficient code.
+🎓 Bachelor's in Tourism Studies + Diploma in Software Engineering.
 
-📚 Continuously learning and improving my technical skills.
+🌱 Learning React, .NET, Node.js and Full Stack Development.
+
+🚀 Interested in Front-End Development, Java Development and modern technologies.
+
+💡 Love solving real-world problems through code.
+
+</td>
+
+<td width="50%">
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=12t-bool&layout=compact&theme=tokyonight"/>
+
+</td>
+</tr>
+</table>
 
 ---
+
+<div align="center">
 
 # 🚀 Featured Projects
 
-## 🌍 TravelEase
+</div>
 
-Tour & Travel Management System built using Java, Servlets, JSP, MySQL, HTML, CSS, and JavaScript.
 
-Features:
+<table>
 
-* User authentication
-* Destination management
-* Package management
-* Booking system
-* Admin dashboard
+<tr>
 
-🔗 Repository:
-https://github.com/12t-bool/TravelEase-
+<td width="50%">
 
----
+<h3>🌍 TravelEase</h3>
 
-## 👥 User Management System
+Tour & Travel Management System built using:
 
-Role-based authentication system with Login, Registration, CRUD Operations, and Session Management.
+Java • Servlets • JSP • MySQL • HTML • CSS • JavaScript
 
-Features:
+<a href="https://github.com/12t-bool/TravelEase-">
+View Repository
+</a>
 
-* User registration
-* Login authentication
-* Role-based access
-* User profile management
-* CRUD operations
+</td>
 
-🔗 Repository:
-https://github.com/12t-bool/UserManagementt
 
----
+<td width="50%">
 
-## 🛒 E-Commerce Website
+<h3>👥 User Management System</h3>
 
-A responsive shopping website with modern UI, product listings, authentication, and clean design.
+Role-based authentication system with:
 
-Technologies:
+Java • JSP • Servlets • MySQL
 
-* ASP.NET Core
-* C#
-* JavaScript
-* HTML
-* CSS
-* SQL
+<a href="https://github.com/12t-bool/UserManagementt">
+View Repository
+</a>
 
-🔗 Repository:
-https://github.com/12t-bool/ECOMMERCE
+</td>
 
----
+</tr>
 
-## 🌐 Personal Portfolio
 
-Animated developer portfolio showcasing my skills, projects, education, and experience.
+<tr>
 
-Built with:
+<td width="50%">
 
-* HTML
-* CSS
-* JavaScript
+<h3>🛒 E-Commerce Website</h3>
 
-🔗 Repository:
-https://github.com/12t-bool/tasneem-portfolio
+Modern shopping platform using:
 
----
+ASP.NET Core • C# • SQL • JavaScript
 
-## 🐙 GitHub Profile Finder
+<a href="https://github.com/12t-bool/ECOMMERCE">
+View Repository
+</a>
 
-A modern GitHub profile explorer that allows users to search any GitHub username and view profile information, statistics, and latest repositories.
+</td>
 
-Features:
 
-* GitHub REST API integration
-* Profile information display
-* Repository cards
-* Followers and following statistics
-* Stars and forks count
-* Responsive glassmorphism dashboard UI
+<td width="50%">
 
-Technologies:
+<h3>🐙 GitHub Profile Finder</h3>
 
-* HTML
-* CSS
-* JavaScript
-* GitHub API
+GitHub explorer using:
 
-🔗 Repository:
-https://github.com/12t-bool/GitHub-Profile-Finder
+HTML • CSS • JavaScript • GitHub API
 
-🌐 Live Demo:
-https://github-explorer-pro.netlify.app/
+<a href="https://github.com/12t-bool/GitHub-Profile-Finder">
+Repository
+</a>
+
+<br>
+
+<a href="https://github-explorer-pro.netlify.app/">
+Live Demo
+</a>
+
+</td>
+
+</tr>
+
+</table>
 
 ---
+
+<div align="center">
 
 # 🛠️ Tech Stack
 
-## 💻 Languages
+<img src="https://skillicons.dev/icons?i=java,html,css,js,react,nextjs,dotnet,nodejs,mysql,mongodb,git,github,vscode" />
 
-* Java
-* JavaScript
-* C#
-* Python
-* SQL
+</div>
 
-## 🎨 Frontend
-
-* HTML5
-* CSS3
-* JavaScript
-* React
-* Next.js
-
-## ⚙️ Backend
-
-* Java Servlets
-* JSP
-* ASP.NET Core
-* Node.js
-* REST APIs
-
-## 🗄️ Databases
-
-* MySQL
-* SQL Server
-* MongoDB
-
-## 🧰 Tools & Platforms
-
-* Git
-* GitHub
-* VS Code
-* NetBeans
-* Visual Studio
 
 ---
+
+<div align="center">
 
 # 💼 Experience
 
-## 💻 Software Engineer Intern
+</div>
 
-### Jammu & Kashmir Tourism Development Corporation (JKTDC)
+### 💻 Software Engineer Intern  
+**Jammu & Kashmir Tourism Development Corporation (JKTDC)**
 
-* Assisted in software development and digital initiatives.
-* Visited and analyzed JKTDC-managed hotels for operational understanding.
-* Collaborated with teams to improve workflow and documentation.
+- Assisted in software development and digital initiatives.
+- Analyzed JKTDC-managed hotels for operational understanding.
+- Worked with teams on documentation and workflow improvements.
+
+
+### 📱 Social Media Manager  
+**Web Involve**
+
+- Managed social media campaigns.
+- Created digital content.
+- Improved online engagement strategies.
+
 
 ---
 
-## 📱 Social Media Manager
-
-### Web Involve
-
-* Managed social media platforms and campaigns.
-* Designed engaging digital content.
-* Improved online engagement through strategic content planning.
-
----
+<div align="center">
 
 # 🌱 Currently Learning
 
-⚛️ React
+<img src="https://skillicons.dev/icons?i=react,nextjs,dotnet,nodejs,cloud" />
 
-🌐 Next.js
+</div>
 
-🟣 .NET
-
-🟢 Node.js
-
-🔗 REST APIs
-
-☁️ Cloud Fundamentals
 
 ---
+
+<div align="center">
+
+# 📊 GitHub Stats
+
+<img src="https://github-readme-stats.vercel.app/api?username=12t-bool&show_icons=true&theme=tokyonight"/>
+
+<br>
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=12t-bool&theme=tokyonight"/>
+
+</div>
+
+
+---
+
+<div align="center">
 
 # 📫 Connect With Me
 
-💼 LinkedIn:
-https://www.linkedin.com/in/khanum-tasneem-956554277
+<a href="https://github.com/12t-bool">
+<img src="https://img.shields.io/badge/GitHub-000?style=for-the-badge&logo=github"/>
+</a>
 
-💻 GitHub:
-https://github.com/12t-bool
+<a href="https://www.linkedin.com/in/khanum-tasneem-956554277">
+<img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin"/>
+</a>
 
----
 
-# ✨ Fun Fact
+<br><br>
 
-I love transforming ideas into elegant, responsive web applications and continuously learning new technologies to become a better Software Engineer.
+⭐ Thanks for visiting my profile!
 
----
-
-# ⭐ Thanks for Visiting!
-
-If you enjoyed my work, consider giving a ⭐ to my repositories.
+</div>
